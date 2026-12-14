@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test Swift package on the iOS Simulator
+        run: |
+          xcodebuild test -scheme EllipsePageControl \
+            -destination "platform=iOS Simulator,name=$(xcrun simctl list devices available | grep -m1 -o 'iPhone [0-9A-Za-z ]*[^ (]' | head -1)"
+      - name: Build the example app
+        run: |
+          cd Example
+          xcodebuild build -scheme EllipsePageControl \
+            -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO
+      - name: Lint podspec
+        run: pod lib lint EllipsePageControl.podspec --allow-warnings
