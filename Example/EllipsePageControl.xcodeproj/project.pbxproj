@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		AA0000012B0000000000A001 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = AA0000022B0000000000A001 /* SceneDelegate.m */; };
 		3F42C3F91F28381A0096EEB1 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 3F42C3F81F28381A0096EEB1 /* main.m */; };
 		3F42C3FC1F28381B0096EEB1 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 3F42C3FB1F28381B0096EEB1 /* AppDelegate.m */; };
 		3F42C3FF1F28381B0096EEB1 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3F42C3FE1F28381B0096EEB1 /* ViewController.m */; };
@@ -36,6 +37,8 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		AA0000022B0000000000A001 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		AA0000032B0000000000A001 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
 		3F42C3F41F28381A0096EEB1 /* EllipsePageControl.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EllipsePageControl.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		3F42C3F81F28381A0096EEB1 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
 		3F42C3FA1F28381A0096EEB1 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
@@ -107,6 +110,8 @@
 				3F626E431F28863800F14E4C /* EllipsePageControl */,
 				3F42C3FA1F28381A0096EEB1 /* AppDelegate.h */,
 				3F42C3FB1F28381B0096EEB1 /* AppDelegate.m */,
+				AA0000032B0000000000A001 /* SceneDelegate.h */,
+				AA0000022B0000000000A001 /* SceneDelegate.m */,
 				3F42C3FD1F28381B0096EEB1 /* ViewController.h */,
 				3F42C3FE1F28381B0096EEB1 /* ViewController.m */,
 				3F42C4001F28381B0096EEB1 /* Main.storyboard */,
@@ -290,6 +295,7 @@
 			files = (
 				3F42C3FF1F28381B0096EEB1 /* ViewController.m in Sources */,
 				3F42C3FC1F28381B0096EEB1 /* AppDelegate.m in Sources */,
+				AA0000012B0000000000A001 /* SceneDelegate.m in Sources */,
 				3F42C3F91F28381A0096EEB1 /* main.m in Sources */,
 				3F626E461F28863800F14E4C /* EllipsePageControl.m in Sources */,
 			);
